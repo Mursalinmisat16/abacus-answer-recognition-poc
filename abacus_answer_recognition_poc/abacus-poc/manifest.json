@@ -1,0 +1,18 @@
+[
+  {
+    "image_id": "sample_001",
+    "correct_answer": "3",
+    "written_answer": "3",
+    "quality": "clear",
+    "topic_id": "buds_l1_bead_count_class2",
+    "notes": "Staged synthetic/de-identified sample placeholder"
+  },
+  {
+    "image_id": "sample_002",
+    "correct_answer": "5",
+    "written_answer": null,
+    "quality": "blank",
+    "topic_id": "buds_l1_bead_count_class3",
+    "notes": "Staged blank answer example for schema check"
+  }
+]

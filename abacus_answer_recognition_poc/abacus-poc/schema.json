@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AbacusAnswerLabel",
+  "type": "object",
+  "required": [
+    "image_id",
+    "correct_answer",
+    "written_answer",
+    "quality"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "image_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "correct_answer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "written_answer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "quality": {
+      "type": "string",
+      "enum": [
+        "clear",
+        "blurry",
+        "occluded",
+        "blank",
+        "unreadable"
+      ]
+    },
+    "topic_id": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
